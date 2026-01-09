@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Roupas - Seu Negócio</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; }
+        header { background-color: #333; color: white; text-align: center; padding: 20px; }
+        nav { background-color: #555; padding: 10px; text-align: center; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; }
+        .container { max-width: 1200px; margin: 20px auto; padding: 20px; background: white; border-radius: 8px; }
+        .product { display: inline-block; width: 30%; margin: 10px; text-align: center; border: 1px solid #ddd; padding: 10px; }
+        .product img { width: 100%; height: 200px; object-fit: cover; }
+        footer { background-color: #333; color: white; text-align: center; padding: 10px; margin-top: 20px; }
+        form { max-width: 400px; margin: 20px auto; }
+        input, textarea { width: 100%; padding: 10px; margin: 5px 0; }
+        button { background-color: #4CAF50; color: white; padding: 10px; border: none; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Catálogo de Roupas - Seu Negócio</h1>
+        <p>Moda acessível e estilosas para todos os gostos. Entregamos em todo o Brasil!</p>
+    </header>
+
+    <nav>
+        <a href="#camisetas">Camisetas</a>
+        <a href="#calcas">Calças</a>
+        <a href="#vestidos">Vestidos</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <div class="container">
+        <h2 id="camisetas">Camisetas</h2>
+        <div class="product">
+            <img src="https://via.placeholder.com/300x200?text=Camiseta+Preta" alt="Camiseta Preta">
+            <h3>Camiseta Básica Preta</h3>
+            <p>Algodão 100%, confortável e versátil.</p>
+            <p><strong>R$ 39,90</strong></p>
+            <button>Comprar</button>
+        </div>
+        <div class="product">
+            <img src="https://via.placeholder.com/300x200?text=Camiseta+Branca" alt="Camiseta Branca">
+            <h3>Camiseta Básica Branca</h3>
+            <p>Ideal para o dia a dia.</p>
+            <p><strong>R$ 39,90</strong></p>
+            <button>Comprar</button>
+        </div>
+        <!-- Adicione mais produtos aqui -->
+
+        <h2 id="calcas">Calças</h2>
+        <div class="product">
+            <img src="https://via.placeholder.com/300x200?text=Calca+Jeans" alt="Calça Jeans">
+            <h3>Calça Jeans Slim</h3>
+            <p>Estilo moderno e durável.</p>
+            <p><strong>R$ 89,90</strong></p>
+            <button>Comprar</button>
+        </div>
+        <!-- Adicione mais produtos aqui -->
+
+        <h2 id="vestidos">Vestidos</h2>
+        <div class="product">
+            <img src="https://via.placeholder.com/300x200?text=Vestido+Flores" alt="Vestido de Flores">
+            <h3>Vestido Floral</h3>
+            <p>Leve e elegante para qualquer ocasião.</p>
+            <p><strong>R$ 79,90</strong></p>
+            <button>Comprar</button>
+        </div>
+        <!-- Adicione mais produtos aqui -->
+    </div>
+
+    <div class="container" id="contato">
+        <h2>Entre em Contato</h2>
+        <form action="#" method="post">
+            <input type="text" name="nome" placeholder="Seu Nome" required>
+            <input type="email" name="email" placeholder="Seu Email" required>
+            <textarea name="mensagem" placeholder="Mensagem" rows="4" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+
+    <footer>
+        <p>&copy; 2023 Seu Negócio. Todos os direitos reservados. | WhatsApp: (11) 99999-9999</p>
+    </footer>
+
+</body>
+</html>
